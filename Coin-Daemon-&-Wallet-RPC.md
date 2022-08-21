@@ -32,7 +32,7 @@ $ monerod --data-dir <data-folder-path> --log-file /dev/null --non-interactive -
 ```
 
 ```console
-$ monero-wallet-rpc --daemon-address 127.0.0.1:18081 --wallet-file=<wallet-file-path> --rpc-bind-port 18082 --rpc-bind-ip 127.0.0.1 --rpc-login <username>:<password> --log-level 1
+$ monero-wallet-rpc --daemon-address 127.0.0.1:18081 --wallet-file=<wallet-file-path> --rpc-bind-port 18082 --rpc-bind-ip 127.0.0.1 --disable-rpc-login --log-level 1
 ```
 
 
